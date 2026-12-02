@@ -1,0 +1,111 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Easiest Tech | Computer Vision and AI, Simplified</title>
+<meta name="description" content="Easiest Tech explains computer vision and edge AI in plain language, and helps teams build video analytics, datasets and on-device inference that work outside the demo.">
+<link rel="canonical" href="https://easiesttech.tech/">
+<link rel="icon" href="icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
+<link rel="icon" href="icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Easiest Tech | Computer Vision and AI, Simplified">
+<meta property="og:description" content="Plain-language computer vision and edge AI, plus practical help building it.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://easiesttech.tech/">
+<meta property="og:image" content="https://easiesttech.tech/og.png">
+<meta name="twitter:card" content="summary">
+<style>
+:root{--bg:#ffffff;--ink:#0b1f2a;--muted:#5b6b73;--line:#e3e9ec;--card:#f5f8fa;--blue:#2563eb;--teal:#0f9d8f;--btn:#2563eb;--btnink:#fff}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a}}
+:root[data-theme="dark"]{--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
+a{color:var(--blue)}
+.wrap{max-width:980px;margin:0 auto;padding:0 20px}
+header{padding:22px 0;border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
+.brand img{width:40px;height:40px}
+.brand span b{color:var(--teal)}
+nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:15px}
+nav a:hover{color:var(--ink)}
+.hero{padding:72px 0 56px}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
+h1 em{font-style:normal;color:var(--teal)}
+.lead{font-size:20px;color:var(--muted);max-width:640px;margin:0 0 28px}
+.btns{display:flex;flex-wrap:wrap;gap:12px}
+.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
+.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+section{padding:48px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:16px}
+.card a{font-weight:600}
+footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
+@media (max-width:560px){nav a{margin-left:14px}.hero{padding-top:44px}}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="brand" href="/"><img src="icon-light.svg" alt="" width="40" height="40" id="logo"><span>Easiest <b>Tech</b></span></a>
+    <nav><a href="#learn">Learn</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+  </div>
+</header>
+
+<main>
+<div class="wrap hero">
+  <h1>Computer vision and AI, <em>simplified</em>.</h1>
+  <p class="lead">We explain how vision systems really work, from dataset to deployment, and help teams build video analytics and edge AI that holds up outside the demo.</p>
+  <div class="btns">
+    <a class="btn" href="https://blog.mhmasum.dev/">Read the field notes</a>
+    <a class="btn alt" href="#contact">Work with us</a>
+  </div>
+</div>
+
+<section id="learn"><div class="wrap">
+  <h2>Learn</h2>
+  <p class="sub">Practical notes and videos on the parts of computer vision that tutorials skip.</p>
+  <div class="grid">
+    <div class="card"><h3>Vision Field Notes</h3><p>Written guides on datasets, evaluation, video analytics and running models on small devices.</p><p><a href="https://blog.mhmasum.dev/">Open the blog</a></p></div>
+    <div class="card"><h3>Easiest Tech on Facebook</h3><p>Updates and short explainers from the channel and the blog.</p><p><a href="https://www.facebook.com/easiesttech/">Visit the page</a></p></div>
+  </div>
+</div></section>
+
+<section id="services"><div class="wrap">
+  <h2>Services</h2>
+  <p class="sub">Small, focused engagements. Tell us what you are trying to see, and we will say honestly whether vision is the right tool.</p>
+  <div class="grid">
+    <div class="card"><h3>Video analytics</h3><p>Counting, zones, dwell time and alerts from camera feeds, with the edge cases planned for.</p></div>
+    <div class="card"><h3>Datasets and labeling</h3><p>Annotation guidelines, format conversion, splits that do not leak, and quality checks.</p></div>
+    <div class="card"><h3>Edge deployment</h3><p>Getting a trained model running on CPU-only and low-power hardware, with power and thermal limits in mind.</p></div>
+    <div class="card"><h3>Review and advice</h3><p>A second pair of eyes on your pipeline, metrics or roadmap before you spend more on it.</p></div>
+  </div>
+</div></section>
+
+<section id="contact"><div class="wrap">
+  <h2>Contact</h2>
+  <p class="sub">Send a short note about your project, your camera or data setup, and what you want to measure.</p>
+  <div class="btns"><a class="btn" href="mailto:hello@easiesttech.tech">hello@easiesttech.tech</a></div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+  <span>&copy; <span id="y">2026</span> Easiest Tech</span>
+  <span><a href="https://blog.mhmasum.dev/">Blog</a> &middot; <a href="https://www.facebook.com/easiesttech/">Facebook</a></span>
+</div></footer>
+
+<script>
+(function(){
+  var mq=window.matchMedia('(prefers-color-scheme: dark)');
+  function set(){document.getElementById('logo').src=mq.matches?'icon-dark.svg':'icon-light.svg'}
+  set(); if(mq.addEventListener) mq.addEventListener('change',set);
+  document.getElementById('y').textContent=new Date().getFullYear();
+})();
+</script>
+</body>
+</html>
