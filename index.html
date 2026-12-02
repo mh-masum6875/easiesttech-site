@@ -3,100 +3,158 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Easiest Tech | Computer Vision and AI, Simplified</title>
-<meta name="description" content="Easiest Tech explains computer vision and edge AI in plain language, and helps teams build video analytics, datasets and on-device inference that work outside the demo.">
+<title>Easiest Tech | Computer Vision and AI for Small Teams</title>
+<meta name="description" content="Easiest Tech builds computer vision and edge AI for small teams and agencies: video analytics, custom detection models and on-device inference. See the live demos.">
 <link rel="canonical" href="https://easiesttech.tech/">
 <link rel="icon" href="icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
 <link rel="icon" href="icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
-<meta property="og:title" content="Easiest Tech | Computer Vision and AI, Simplified">
-<meta property="og:description" content="Plain-language computer vision and edge AI, plus practical help building it.">
+<meta property="og:title" content="Easiest Tech | Computer Vision and AI for Small Teams">
+<meta property="og:description" content="Video analytics, custom detection models and edge AI. Try the live demos.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://easiesttech.tech/">
 <meta property="og:image" content="https://easiesttech.tech/og.png">
 <meta name="twitter:card" content="summary">
 <style>
-:root{--bg:#ffffff;--ink:#0b1f2a;--muted:#5b6b73;--line:#e3e9ec;--card:#f5f8fa;--blue:#2563eb;--teal:#0f9d8f;--btn:#2563eb;--btnink:#fff}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a}}
-:root[data-theme="dark"]{--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a}
+:root{--bg:#ffffff;--ink:#0b1f2a;--muted:#5b6b73;--line:#e3e9ec;--card:#f5f8fa;--blue:#2563eb;--teal:#0f9d8f;--btn:#2563eb;--btnink:#fff;--band:#0b1f2a;--bandink:#f1f6f8}
+@media (prefers-color-scheme:dark){:root{--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a;--band:#07151d}}
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
 a{color:var(--blue)}
-.wrap{max-width:980px;margin:0 auto;padding:0 20px}
-header{padding:22px 0;border-bottom:1px solid var(--line)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{padding:18px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
 header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
 .brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
-.brand img{width:40px;height:40px}
-.brand span b{color:var(--teal)}
-nav a{margin-left:20px;color:var(--muted);text-decoration:none;font-size:15px}
+.brand img{width:38px;height:38px}
+.brand b{color:var(--teal)}
+nav{display:flex;align-items:center;gap:20px}
+nav a{color:var(--muted);text-decoration:none;font-size:15px}
 nav a:hover{color:var(--ink)}
-.hero{padding:72px 0 56px}
-h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0 0 18px;letter-spacing:-.02em}
+nav a.cta{background:var(--btn);color:var(--btnink);padding:8px 16px;border-radius:999px;font-weight:600}
+.hero{padding:80px 0 60px}
+.tag{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:14px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em;max-width:760px}
 h1 em{font-style:normal;color:var(--teal)}
-.lead{font-size:20px;color:var(--muted);max-width:640px;margin:0 0 28px}
+.lead{font-size:20px;color:var(--muted);max-width:660px;margin:0 0 28px}
 .btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:12px 22px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
+.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
 .btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
-section{padding:48px 0;border-top:1px solid var(--line)}
-h2{font-size:28px;margin:0 0 8px;letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 28px;max-width:640px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;color:var(--muted);font-size:15px}
+.facts span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px}
+section{padding:56px 0;border-top:1px solid var(--line)}
+h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 30px;max-width:680px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
 .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{margin:0 0 6px;font-size:18px}
-.card p{margin:0;color:var(--muted);font-size:16px}
-.card a{font-weight:600}
+.card h3{margin:0 0 6px;font-size:19px}
+.card p{margin:0 0 10px;color:var(--muted);font-size:16px}
+.card p:last-child{margin-bottom:0}
+.feature{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;background:var(--band);color:var(--bandink);border-radius:18px;padding:34px}
+.feature h3{margin:0 0 10px;font-size:26px}
+.feature p{color:#b9cad2;margin:0 0 14px}
+.feature a.btn{background:var(--teal);color:#0b1f2a}
+.feature a.btn.alt{background:transparent;color:var(--bandink);border:1px solid #2a4656}
+.feature ul{margin:0;padding:0;list-style:none}
+.feature li{padding:9px 0;border-bottom:1px solid #1e3643;font-size:16px}
+.feature li:last-child{border-bottom:0}
+.feature li b{color:var(--teal);font-weight:600}
+.note{font-size:14px;color:var(--muted);margin-top:14px}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
+.step{border-top:3px solid var(--teal);padding-top:14px}
+.step:before{counter-increment:s;content:"0" counter(s);color:var(--teal);font-weight:700}
+.step h3{margin:4px 0 4px;font-size:18px}
+.step p{margin:0;color:var(--muted);font-size:16px}
+.cta-band{background:var(--band);color:var(--bandink);border-radius:18px;padding:40px;text-align:center}
+.cta-band h2{margin-bottom:10px}
+.cta-band p{color:#b9cad2;margin:0 auto 22px;max-width:560px}
+.cta-band .btn{background:var(--teal);color:#0b1f2a}
 footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-@media (max-width:560px){nav a{margin-left:14px}.hero{padding-top:44px}}
+@media (max-width:760px){.feature{grid-template-columns:1fr;padding:24px}nav a:not(.cta){display:none}.hero{padding-top:48px}}
 </style>
 </head>
 <body>
 <header>
   <div class="wrap">
-    <a class="brand" href="/"><img src="icon-light.svg" alt="" width="40" height="40" id="logo"><span>Easiest <b>Tech</b></span></a>
-    <nav><a href="#learn">Learn</a><a href="#services">Services</a><a href="#contact">Contact</a></nav>
+    <a class="brand" href="/"><img src="icon-light.svg" alt="" width="38" height="38" id="logo"><span>Easiest <b>Tech</b></span></a>
+    <nav><a href="#work">Work</a><a href="#services">Services</a><a href="#process">Process</a><a href="#learn">Learn</a><a class="cta" href="#contact">Start a project</a></nav>
   </div>
 </header>
 
 <main>
 <div class="wrap hero">
-  <h1>Computer vision and AI, <em>simplified</em>.</h1>
-  <p class="lead">We explain how vision systems really work, from dataset to deployment, and help teams build video analytics and edge AI that holds up outside the demo.</p>
+  <span class="tag">Computer vision &amp; edge AI</span>
+  <h1>AI that sees, built to <em>work outside the demo</em>.</h1>
+  <p class="lead">We help small teams and agencies turn cameras and video into measurable results: custom detection models, video analytics, and AI that runs on the hardware you already have.</p>
   <div class="btns">
-    <a class="btn" href="https://blog.mhmasum.dev/">Read the field notes</a>
-    <a class="btn alt" href="#contact">Work with us</a>
+    <a class="btn" href="#contact">Start a project</a>
+    <a class="btn alt" href="https://mhmasum.dev/cv-test-bench/">Try the live demo</a>
   </div>
+  <div class="facts"><span>Models that run in the browser or on CPU-only boxes</span><span>Honest feasibility check before you spend</span><span>Plain-language reports</span></div>
 </div>
 
-<section id="learn"><div class="wrap">
-  <h2>Learn</h2>
-  <p class="sub">Practical notes and videos on the parts of computer vision that tutorials skip.</p>
-  <div class="grid">
-    <div class="card"><h3>Vision Field Notes</h3><p>Written guides on datasets, evaluation, video analytics and running models on small devices.</p><p><a href="https://blog.mhmasum.dev/">Open the blog</a></p></div>
-    <div class="card"><h3>Easiest Tech on Facebook</h3><p>Updates and short explainers from the channel and the blog.</p><p><a href="https://www.facebook.com/easiesttech/">Visit the page</a></p></div>
+<section id="work"><div class="wrap">
+  <h2>Work you can try right now</h2>
+  <p class="sub">No slide decks. These are working tools and published guides, built in the open.</p>
+
+  <div class="feature">
+    <div>
+      <h3>CV Test Bench</h3>
+      <p>A browser app for testing detection models on your own footage. Use a webcam, a video file or a stream, add your own ONNX model, and see detections, tracking, zones and alerts. Everything runs in the page and nothing is uploaded.</p>
+      <p>A server version is available on GitHub for live RTSP streams.</p>
+      <div class="btns"><a class="btn" href="https://mhmasum.dev/cv-test-bench/">Open the demo</a><a class="btn alt" href="https://github.com/mh-masum6875/cv-test-bench">View on GitHub</a></div>
+    </div>
+    <ul>
+      <li><b>Stray dog monitoring</b><br>Alerts on lone dogs and packs, counts road crossings</li>
+      <li><b>Retail</b><br>Alerts when a customer stays in an aisle</li>
+      <li><b>Traffic</b><br>Counts vehicles in each direction, warns on busy roads</li>
+      <li><b>Workplace safety</b><br>Alerts when a person enters a marked floor zone</li>
+    </ul>
+  </div>
+  <p class="note">The demo footage is AI-generated, so you can see how the system behaves without anyone's real cameras being used.</p>
+
+  <div class="grid" style="margin-top:22px">
+    <div class="card"><h3>CV Lab</h3><p>Interactive experiments for understanding how vision models behave, part of the same test bench.</p><p><a href="https://mhmasum.dev/cv-test-bench/lab/">Open the lab</a></p></div>
+    <div class="card"><h3>Vision Field Notes</h3><p>Practical guides on datasets, evaluation, video analytics, dwell time and powering edge devices, written for people who ship.</p><p><a href="https://blog.mhmasum.dev/">Read the blog</a></p></div>
   </div>
 </div></section>
 
 <section id="services"><div class="wrap">
-  <h2>Services</h2>
-  <p class="sub">Small, focused engagements. Tell us what you are trying to see, and we will say honestly whether vision is the right tool.</p>
+  <h2>What we build</h2>
+  <p class="sub">Small, focused engagements with a clear question and a measurable answer.</p>
   <div class="grid">
-    <div class="card"><h3>Video analytics</h3><p>Counting, zones, dwell time and alerts from camera feeds, with the edge cases planned for.</p></div>
-    <div class="card"><h3>Datasets and labeling</h3><p>Annotation guidelines, format conversion, splits that do not leak, and quality checks.</p></div>
-    <div class="card"><h3>Edge deployment</h3><p>Getting a trained model running on CPU-only and low-power hardware, with power and thermal limits in mind.</p></div>
-    <div class="card"><h3>Review and advice</h3><p>A second pair of eyes on your pipeline, metrics or roadmap before you spend more on it.</p></div>
+    <div class="card"><h3>Custom detection models</h3><p>Train and tune a model on your own images, with an honest report on where it works and where it fails.</p></div>
+    <div class="card"><h3>Video analytics</h3><p>Counting, zones, dwell time, direction and alerts from camera feeds, with the edge cases planned for.</p></div>
+    <div class="card"><h3>Edge deployment</h3><p>Make a model faster and smaller so it runs on CPU-only and low-power hardware, within your power and thermal limits.</p></div>
+    <div class="card"><h3>Datasets and labeling</h3><p>Annotation guidelines, format conversion, train, validation and test splits that do not leak, and quality checks.</p></div>
+    <div class="card"><h3>Pipeline review</h3><p>A second pair of eyes on your metrics, data or roadmap before you spend more on it.</p></div>
+    <div class="card"><h3>Proof of concept</h3><p>A working prototype on your footage, so you can decide with evidence instead of a pitch.</p></div>
   </div>
 </div></section>
 
-<section id="contact"><div class="wrap">
-  <h2>Contact</h2>
-  <p class="sub">Send a short note about your project, your camera or data setup, and what you want to measure.</p>
-  <div class="btns"><a class="btn" href="mailto:hello@easiesttech.tech">hello@easiesttech.tech</a></div>
+<section id="process"><div class="wrap">
+  <h2>How a project works</h2>
+  <p class="sub">Short steps, and you can stop after any of them.</p>
+  <div class="steps">
+    <div class="step"><h3>Scope</h3><p>We agree what you want to measure and whether vision is the right tool.</p></div>
+    <div class="step"><h3>Prototype</h3><p>A first version on your footage in the CV Test Bench, so you can see it work.</p></div>
+    <div class="step"><h3>Evaluate</h3><p>Clear numbers on accuracy, speed and failure cases, in plain language.</p></div>
+    <div class="step"><h3>Deploy</h3><p>Packaged to run where you need it, with hand-over notes your team can follow.</p></div>
+  </div>
+</div></section>
+
+<section id="learn"><div class="wrap">
+  <div class="cta-band" id="contact">
+    <h2>Have cameras and a question?</h2>
+    <p>Send a short note about your setup and what you want to measure. We will reply with an honest view on whether it is worth building.</p>
+    <a class="btn" href="mailto:hello@easiesttech.tech?subject=Project%20enquiry">hello@easiesttech.tech</a>
+  </div>
 </div></section>
 </main>
 
 <footer><div class="wrap">
   <span>&copy; <span id="y">2026</span> Easiest Tech</span>
-  <span><a href="https://blog.mhmasum.dev/">Blog</a> &middot; <a href="https://www.facebook.com/easiesttech/">Facebook</a></span>
+  <span><a href="https://mhmasum.dev/cv-test-bench/">CV Test Bench</a> &middot; <a href="https://blog.mhmasum.dev/">Blog</a> &middot; <a href="https://github.com/mh-masum6875">GitHub</a> &middot; <a href="https://www.facebook.com/easiesttech/">Facebook</a></span>
 </div></footer>
 
 <script>
