@@ -3,217 +3,118 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Easiest Tech | Computer Vision and AI for Small Teams</title>
-<meta name="description" content="Computer vision for small teams: people counting, dwell time, zone alerts and edge AI that runs on your own hardware. Try the free live demo, then send a note about your cameras.">
+<title>Easiest Tech | Computer Vision and Edge AI for Small Teams</title>
+<meta name="description" content="A small studio for people counting, dwell time, zone alerts and edge AI that runs on your own hardware. Try the free demo, then send a note about your cameras.">
 <link rel="canonical" href="https://easiesttech.tech/">
+
 <meta name="theme-color" content="#0b1f2a">
-<link rel="icon" href="icon-light.svg" type="image/svg+xml" media="(prefers-color-scheme: light)">
-<link rel="icon" href="icon-dark.svg" type="image/svg+xml" media="(prefers-color-scheme: dark)">
+<link rel="icon" href="/icon-light.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/style.css">
 <meta property="og:site_name" content="Easiest Tech">
-<meta property="og:title" content="Easiest Tech | Computer Vision and AI for Small Teams">
-<meta property="og:description" content="People counting, dwell time, zone alerts and edge AI for small teams. Try the free live demo.">
+<meta property="og:locale" content="en_GB">
+<meta property="og:title" content="Easiest Tech | Computer Vision and Edge AI for Small Teams">
+<meta property="og:description" content="A small studio for people counting, dwell time, zone alerts and edge AI that runs on your own hardware. Try the free demo, then send a note about your cameras.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://easiesttech.tech/">
-<meta property="og:image" content="https://easiesttech.tech/og.png">
-<meta property="og:image:alt" content="Easiest Tech logo">
-<meta name="twitter:card" content="summary">
-<meta name="twitter:title" content="Easiest Tech | Computer Vision and AI for Small Teams">
-<meta name="twitter:description" content="People counting, dwell time, zone alerts and edge AI for small teams.">
-<meta name="twitter:image" content="https://easiesttech.tech/og.png">
-<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://easiesttech.tech/#org","name":"Easiest Tech","url":"https://easiesttech.tech/","logo":"https://easiesttech.tech/og.png","email":"hello@easiesttech.tech","description":"Computer vision and edge AI for small teams: people counting, dwell time, zone alerts and on-device deployment.","sameAs":["https://www.youtube.com/@easiesttech6875","https://github.com/mh-masum6875","https://www.facebook.com/easiesttech/","https://blog.mhmasum.dev/"],"contactPoint":{"@type":"ContactPoint","contactType":"sales","email":"hello@easiesttech.tech"}},{"@type":"WebSite","@id":"https://easiesttech.tech/#site","url":"https://easiesttech.tech/","name":"Easiest Tech","publisher":{"@id":"https://easiesttech.tech/#org"}}]}</script>
-<script type="application/ld+json">{"@context":"https://schema.org","@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Do I need special cameras?", "acceptedAnswer": {"@type": "Answer", "text": "Usually not. Most IP cameras, webcams and even recorded files work. What matters more is the angle, the lighting and how big people or objects appear in the frame. We check a sample of your footage before agreeing to anything."}}, {"@type": "Question", "name": "Does the video have to go to the cloud?", "acceptedAnswer": {"@type": "Answer", "text": "No. Models can run on a normal PC, a CPU-only box or a small edge device next to the camera, so footage can stay on site. Whether that is fast enough depends on the model and the hardware, and we measure it."}}, {"@type": "Question", "name": "How accurate will it be?", "acceptedAnswer": {"@type": "Answer", "text": "It depends on your scene. We will not quote a number before seeing your footage. In the evaluation step you get measured results on your own clips, including the cases where it fails."}}, {"@type": "Question", "name": "Is the demo footage real?", "acceptedAnswer": {"@type": "Answer", "text": "No. The demo clips on the live demo and on YouTube are AI-generated, so nobody's real cameras or customers are shown. They show how the software behaves, not results from a customer site."}}, {"@type": "Question", "name": "Can you tell me before I spend money whether this is worth it?", "acceptedAnswer": {"@type": "Answer", "text": "Yes, that is what the first step is for. If a camera is the wrong tool, or your footage is too poor, we will say so."}}, {"@type": "Question", "name": "Who do I talk to?", "acceptedAnswer": {"@type": "Answer", "text": "Easiest Tech is a small studio. You deal directly with the person doing the work. Write to hello@easiesttech.tech."}}, {"@type": "Question", "name": "Do you do pricing?", "acceptedAnswer": {"@type": "Answer", "text": "Pricing depends on the scope, so there is no price list. After the first note we will tell you what the first step involves and what it costs before you commit to it."}}]}</script>
-<style>
-:root{--bg:#ffffff;--ink:#0b1f2a;--muted:#5b6b73;--line:#e3e9ec;--card:#f5f8fa;--blue:#2563eb;--teal:#0f9d8f;--btn:#2563eb;--btnink:#fff;--band:#0b1f2a;--bandink:#f1f6f8}
-@media (prefers-color-scheme:dark){:root{--bg:#0b1f2a;--ink:#f1f6f8;--muted:#9fb4bd;--line:#1e3643;--card:#10293a;--blue:#60a5fa;--teal:#2dd4bf;--btn:#2dd4bf;--btnink:#0b1f2a;--band:#07151d}}
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif}
-a{color:var(--blue)}
-.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
-header{padding:18px 0;border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
-header .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px}
-.brand{display:flex;align-items:center;gap:12px;font-weight:700;font-size:20px;color:var(--ink);text-decoration:none}
-.brand img{width:38px;height:38px}
-.brand b{color:var(--teal)}
-nav{display:flex;align-items:center;gap:20px}
-nav a{color:var(--muted);text-decoration:none;font-size:15px}
-nav a:hover{color:var(--ink)}
-nav a.cta{background:var(--btn);color:var(--btnink);padding:8px 16px;border-radius:999px;font-weight:600}
-.hero{padding:80px 0 60px}
-.tag{display:inline-block;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--teal);font-weight:600;margin-bottom:14px}
-h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em;max-width:760px}
-h1 em{font-style:normal;color:var(--teal)}
-.lead{font-size:20px;color:var(--muted);max-width:660px;margin:0 0 28px}
-.btns{display:flex;flex-wrap:wrap;gap:12px}
-.btn{display:inline-block;padding:13px 24px;border-radius:999px;background:var(--btn);color:var(--btnink);font-weight:600;text-decoration:none}
-.btn.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
-.facts{display:flex;flex-wrap:wrap;gap:10px 28px;margin-top:36px;color:var(--muted);font-size:15px}
-.facts span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:var(--teal);margin-right:8px}
-section{padding:56px 0;border-top:1px solid var(--line)}
-h2{font-size:30px;margin:0 0 8px;letter-spacing:-.01em}
-.sub{color:var(--muted);margin:0 0 30px;max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
-.card h3{margin:0 0 6px;font-size:19px}
-.card p{margin:0 0 10px;color:var(--muted);font-size:16px}
-.card p:last-child{margin-bottom:0}
-.feature{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;background:var(--band);color:var(--bandink);border-radius:18px;padding:34px}
-.feature h3{margin:0 0 10px;font-size:26px}
-.feature p{color:#b9cad2;margin:0 0 14px}
-.feature a.btn{background:var(--teal);color:#0b1f2a}
-.feature a.btn.alt{background:transparent;color:var(--bandink);border:1px solid #2a4656}
-.feature ul{margin:0;padding:0;list-style:none}
-.feature li{padding:9px 0;border-bottom:1px solid #1e3643;font-size:16px}
-.feature li:last-child{border-bottom:0}
-.feature li b{color:var(--teal);font-weight:600}
-.note{font-size:14px;color:var(--muted);margin-top:14px}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}
-.step{border-top:3px solid var(--teal);padding-top:14px}
-.step:before{counter-increment:s;content:"0" counter(s);color:var(--teal);font-weight:700}
-.step h3{margin:4px 0 4px;font-size:18px}
-.step p{margin:0;color:var(--muted);font-size:16px}
-.cta-band{background:var(--band);color:var(--bandink);border-radius:18px;padding:40px;text-align:center}
-.cta-band h2{margin-bottom:10px}
-.cta-band p{color:#b9cad2;margin:0 auto 22px;max-width:560px}
-.cta-band .btn{background:var(--teal);color:#0b1f2a}
-footer{padding:36px 0;border-top:1px solid var(--line);color:var(--muted);font-size:15px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:12px 24px;justify-content:space-between}
-@media (max-width:760px){.feature{grid-template-columns:1fr;padding:24px}nav a:not(.cta){display:none}.hero{padding-top:48px}}
-
-.skip{position:absolute;left:-999px;top:0;background:var(--btn);color:var(--btnink);padding:10px 16px;z-index:10}
-.skip:focus{left:8px;top:8px}
-a:focus-visible,summary:focus-visible{outline:3px solid var(--teal);outline-offset:3px;border-radius:4px}
-.btn.alt{border-color:var(--muted)}
-.card ul{margin:0;padding-left:18px;color:var(--muted);font-size:16px}
-.card ul li{margin:2px 0}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:16px}
-.use{margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
-.use li{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px 16px;font-size:16px}
-.use b{display:block;color:var(--ink)}
-.use span{color:var(--muted);font-size:15px}
-details{border-bottom:1px solid var(--line);padding:14px 0}
-summary{cursor:pointer;font-weight:600;font-size:18px}
-details p{margin:10px 0 0;color:var(--muted);max-width:720px}
-.mail{font-size:18px;word-break:break-all}
-.small{font-size:14px;color:var(--muted)}
-.cta-band .btn.alt{background:transparent;color:var(--bandink);border:1px solid #4a6573}
-.feature .btns{margin-top:6px}
-.badge{display:inline-block;font-size:13px;border:1px solid var(--line);border-radius:999px;padding:2px 10px;color:var(--muted);margin-bottom:10px}
-@media (max-width:760px){h2{font-size:26px}.cta-band{padding:28px 20px}.lead{font-size:18px}nav a.cta{padding:8px 14px}}
-@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style>
+<meta property="og:image" content="https://easiesttech.tech/social-card.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Easiest Tech: computer vision and edge AI for small teams">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Easiest Tech | Computer Vision and Edge AI for Small Teams">
+<meta name="twitter:description" content="A small studio for people counting, dwell time, zone alerts and edge AI that runs on your own hardware. Try the free demo, then send a note about your cameras.">
+<meta name="twitter:image" content="https://easiesttech.tech/social-card.png">
+<meta name="twitter:image:alt" content="Easiest Tech: computer vision and edge AI for small teams">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://easiesttech.tech/#org","name":"Easiest Tech","url":"https://easiesttech.tech/","logo":"https://easiesttech.tech/og.png","email":"hello@easiesttech.tech","description":"A small studio doing computer vision and edge AI for small teams: people counting, dwell time, zone alerts and on-device deployment.","founder":{"@id":"https://easiesttech.tech/about/#maidul"},"sameAs":["https://www.youtube.com/@easiesttech6875","https://github.com/mh-masum6875","https://www.facebook.com/easiesttech/","https://blog.mhmasum.dev/"],"contactPoint":{"@type":"ContactPoint","contactType":"customer support","email":"hello@easiesttech.tech","availableLanguage":"English"}},{"@type":"WebSite","@id":"https://easiesttech.tech/#site","url":"https://easiesttech.tech/","name":"Easiest Tech","publisher":{"@id":"https://easiesttech.tech/#org"}},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Do I need special cameras?","acceptedAnswer":{"@type":"Answer","text":"Usually not. Most IP cameras, webcams and even recorded files work. What matters more is the angle, the lighting and how big people or objects appear in the frame. We check a sample of your footage before agreeing to anything."}},{"@type":"Question","name":"Does the video have to go to the cloud?","acceptedAnswer":{"@type":"Answer","text":"No. Models can run on a normal PC, a CPU-only box or a small edge device next to the camera, so footage can stay on site. Whether that is fast enough depends on the model and the hardware, and we measure it."}},{"@type":"Question","name":"How accurate will it be?","acceptedAnswer":{"@type":"Answer","text":"It depends on your scene. We will not quote a number before seeing your footage. In the evaluation step you get measured results on your own clips, including the cases where it fails."}},{"@type":"Question","name":"Is the demo footage real?","acceptedAnswer":{"@type":"Answer","text":"No. The demo clips on the live demo and on YouTube are AI-generated, so nobody's real cameras or customers are shown. They show how the software behaves, not results from a customer site."}},{"@type":"Question","name":"Can you tell me whether this is worth it before I spend money?","acceptedAnswer":{"@type":"Answer","text":"Yes, that is what the feasibility check is for. If a camera is the wrong tool, or your footage is too poor, we will say so."}},{"@type":"Question","name":"Who will I be dealing with?","acceptedAnswer":{"@type":"Answer","text":"Easiest Tech is a small studio run by Maidul Hasan Masum, an AI engineer. You deal with the person doing the work. Write to hello@easiesttech.tech."}},{"@type":"Question","name":"Do you publish prices?","acceptedAnswer":{"@type":"Answer","text":"No. Cost depends on the scope, so there is no price list. After your first note we say what the first step involves and what it costs before you commit to it."}}]}]}</script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header>
-  <div class="wrap">
-    <a class="brand" href="/"><img src="icon-light.svg" alt="" width="38" height="38" id="logo"><span>Easiest <b>Tech</b></span></a>
-    <nav aria-label="Main"><a href="#demo">Demo</a><a href="#services">Services</a><a href="#process">Process</a><a href="#faq">FAQ</a><a class="cta" href="#contact">Contact</a></nav>
-  </div>
+<div class="wrap">
+<a class="brand" href="/"><img src="/icon-light.svg" alt="" width="36" height="36"><span>Easiest <b>Tech</b></span></a>
+<nav aria-label="Main"><ul><li><a href="/" aria-current="page">Home</a></li><li><a href="/services/">Services</a></li><li><a href="/process/">How it works</a></li><li><a href="/demos/">Demos</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li></ul></nav>
+</div>
 </header>
 
 <main id="main">
+
 <div class="wrap hero">
-  <span class="tag">Computer vision for small teams</span>
-  <h1>Count people, measure dwell time, get <em>zone alerts</em> from the cameras you have.</h1>
-  <p class="lead">Easiest Tech is a small studio that builds video analytics and edge AI for shops, sites and teams that cannot afford a big vision project. We start by checking, on your footage, whether it will work at all.</p>
-  <div class="btns">
-    <a class="btn" href="#contact">Describe your cameras</a>
-    <a class="btn alt" href="https://mhmasum.dev/cv-test-bench/">Try the free live demo</a>
-  </div>
-  <div class="facts"><span>Runs on a PC or small edge device</span><span>Video can stay on site</span><span>Feasibility check first</span></div>
+<span class="tag">Computer vision for small teams</span>
+<h1>Count people, measure dwell time and get zone alerts from the cameras you already have.</h1>
+<p class="lead">Easiest Tech is a small studio that builds video analytics and edge AI for shops, sites and teams that cannot fund a big vision project. We start by testing your footage to see whether the idea will work at all.</p>
+<div class="btns"><a class="btn" href="mailto:hello@easiesttech.tech?subject=Enquiry%3A%20video%20analytics%20project&amp;body=Hi%2C%0A%0AI%27d%20like%20to%20ask%20about%20a%20project.%0A%0AName%20and%20company%3A%0A%0AWhat%20I%20want%20to%20measure%3A%0A%0AAbout%20the%20cameras%0A-%20How%20many%20cameras%2C%20and%20indoors%20or%20outdoors%0A-%20Roughly%20how%20high%20they%20are%20mounted%20and%20what%20they%20point%20at%0A-%20Live%20stream%20%28RTSP%20or%20similar%29%20or%20recorded%20files%0A%0AWhat%20you%20want%20measured%0A-%20The%20question%20in%20one%20sentence%20%28for%20example%3A%20how%20many%20people%20come%20in%20per%20hour%29%0A-%20What%20a%20useful%20answer%20looks%20like%2C%20and%20what%20it%20would%20change%20for%20you%0A%0ASample%20footage%0A-%20A%20few%20short%20clips%20from%20the%20real%20camera%2C%20in%20different%20lighting%20if%20possible%0A-%20Please%20blur%20or%20leave%20out%20anything%20you%20are%20not%20allowed%20to%20share%0A%0AWhere%20it%20has%20to%20run%0A-%20Existing%20PC%20or%20server%2C%20a%20small%20device%2C%20or%20open%0A-%20Whether%20video%20is%20allowed%20to%20leave%20the%20site%0A%0ATiming%0A-%20Any%20date%20you%20are%20working%20towards%0A%0AThanks%2C%0A">Email us about your cameras</a><a class="btn alt" href="/demos/">See the demos</a></div>
+<ul class="facts"><li>Runs on a PC or small edge device</li><li>Video can stay on site</li><li>Feasibility check comes first</li></ul>
 </div>
 
-<section id="uses"><div class="wrap">
-  <h2>What it can measure</h2>
-  <p class="sub">Typical questions a camera can answer once the right model and rules are in place.</p>
-  <ul class="use">
-    <li><b>People counting</b><span>How many came in, went out, or are in the room now.</span></li>
-    <li><b>Dwell time</b><span>How long someone stays in an aisle, queue or area.</span></li>
-    <li><b>Zone alerts</b><span>A warning when a person, vehicle or animal enters a marked zone.</span></li>
-    <li><b>Direction and crossing counts</b><span>Traffic or foot flow in each direction across a line.</span></li>
-    <li><b>Edge AI deployment</b><span>The same model made small and fast enough for CPU-only or low-power hardware.</span></li>
-  </ul>
-</div></section>
-
-<section id="demo"><div class="wrap">
-  <h2>Try it before you write to us</h2>
-  <p class="sub">A free working tool, not a slide deck.</p>
-  <div class="feature">
-    <div>
-      <h3>CV Test Bench</h3>
-      <p>A browser app for testing detection models on footage. Use a webcam or a video file, add your own ONNX model, and see detections, tracking, zones and alerts. It runs in the page and nothing is uploaded.</p>
-      <p>A server version on GitHub handles live RTSP streams.</p>
-      <div class="btns"><a class="btn" href="https://mhmasum.dev/cv-test-bench/">Open the live demo</a><a class="btn alt" href="https://github.com/mh-masum6875/cv-test-bench">View on GitHub</a></div>
-    </div>
-    <ul>
-      <li><b>Stray dog monitoring</b><br>Alerts on lone dogs and packs, counts road crossings</li>
-      <li><b>Retail aisle</b><br>Alerts when a customer stays in an aisle</li>
-      <li><b>Traffic</b><br>Counts vehicles in each direction</li>
-      <li><b>Workplace safety</b><br>Alerts when a person enters a marked floor zone</li>
-    </ul>
-  </div>
-  <p class="note"><b>The demo footage is AI-generated.</b> It is used so no real person's camera is shown. These are demos of how the software behaves, not results from a customer site, and we have no customer case studies to show yet.</p>
-  <div class="grid" style="margin-top:22px">
-    <div class="card"><h3>Watch short demos</h3><p>Short clips of the demo scenarios (AI-generated footage) and explainers on the YouTube channel.</p><p><a href="https://www.youtube.com/@easiesttech6875">Easiest Tech on YouTube</a></p></div>
-    <div class="card"><h3>Read how we think</h3><p>Practical notes on dwell time, evaluation, datasets and powering edge devices on the Vision Field Notes blog.</p><p><a href="https://blog.mhmasum.dev/">Read the blog</a></p></div>
-    <div class="card"><h3>CV Lab</h3><p>Interactive experiments for seeing how vision models behave, part of the same test bench.</p><p><a href="https://mhmasum.dev/cv-test-bench/lab/">Open the lab</a></p></div>
-  </div>
-</div></section>
-
-<section id="services"><div class="wrap">
-  <h2>What we do</h2>
-  <p class="sub">Small, focused jobs with a clear question and a measurable answer. You can start with just the first one.</p>
-  <div class="grid">
-    <div class="card"><h3>Feasibility check</h3><p>We test your sample footage and tell you honestly if the idea is realistic, and what camera or lighting changes would help.</p></div>
-    <div class="card"><h3>Proof of concept</h3><p>A working prototype on your footage, so you decide from evidence and not a pitch.</p></div>
-    <div class="card"><h3>Video analytics build</h3><p>Counting, zones, dwell time, direction and alerts from camera feeds, with the awkward cases planned for.</p></div>
-    <div class="card"><h3>Custom detection models</h3><p>Train and tune a model on your own images, with a report on where it works and where it fails.</p></div>
-    <div class="card"><h3>Edge deployment</h3><p>Make a model faster and smaller so it runs on CPU-only or low-power hardware within your power limits.</p></div>
-    <div class="card"><h3>Review and second opinion</h3><p>A look at your metrics, data or plan before you spend more on it.</p></div>
-  </div>
-</div></section>
-
-<section id="process"><div class="wrap">
-  <h2>How a project works</h2>
-  <p class="sub">Short steps. You can stop after any of them.</p>
-  <div class="steps">
-    <div class="step"><h3>Talk</h3><p>You tell us what you want to measure and what cameras you have.</p></div>
-    <div class="step"><h3>Check</h3><p>We try your sample footage and say whether it is worth building.</p></div>
-    <div class="step"><h3>Prototype</h3><p>A first version on your footage that you can watch working.</p></div>
-    <div class="step"><h3>Evaluate</h3><p>Measured accuracy, speed and failure cases, in plain language.</p></div>
-    <div class="step"><h3>Deploy</h3><p>Packaged to run where you need it, with notes your team can follow.</p></div>
-  </div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-  <h2>Questions</h2>
-  <details><summary>Do I need special cameras?</summary><p>Usually not. Most IP cameras, webcams and even recorded files work. What matters more is the angle, the lighting and how big people or objects appear in the frame. We check a sample of your footage before agreeing to anything.</p></details><details><summary>Does the video have to go to the cloud?</summary><p>No. Models can run on a normal PC, a CPU-only box or a small edge device next to the camera, so footage can stay on site. Whether that is fast enough depends on the model and the hardware, and we measure it.</p></details><details><summary>How accurate will it be?</summary><p>It depends on your scene. We will not quote a number before seeing your footage. In the evaluation step you get measured results on your own clips, including the cases where it fails.</p></details><details><summary>Is the demo footage real?</summary><p>No. The demo clips on the live demo and on YouTube are AI-generated, so nobody's real cameras or customers are shown. They show how the software behaves, not results from a customer site.</p></details><details><summary>Can you tell me before I spend money whether this is worth it?</summary><p>Yes, that is what the first step is for. If a camera is the wrong tool, or your footage is too poor, we will say so.</p></details><details><summary>Who do I talk to?</summary><p>Easiest Tech is a small studio. You deal directly with the person doing the work. Write to hello@easiesttech.tech.</p></details><details><summary>Do you do pricing?</summary><p>Pricing depends on the scope, so there is no price list. After the first note we will tell you what the first step involves and what it costs before you commit to it.</p></details>
+<section><div class="wrap">
+<h2>What a camera can measure</h2>
+<p class="sub">Typical questions a camera can answer once the right model and rules are in place.</p>
+<div class="grid">
+<div class="card"><h3>People counting</h3><p>How many came in, went out, or are in the room now.</p></div>
+<div class="card"><h3>Dwell time</h3><p>How long someone stays in an aisle, queue or area.</p></div>
+<div class="card"><h3>Zone alerts</h3><p>A warning when a person, vehicle or animal enters a marked zone.</p></div>
+<div class="card"><h3>Direction and crossing counts</h3><p>Traffic or foot flow in each direction across a line.</p></div>
+<div class="card"><h3>Edge AI deployment</h3><p>The same model made small and fast enough for CPU-only or low-power hardware.</p></div>
+</div>
 </div></section>
 
 <section><div class="wrap">
-  <div class="cta-band" id="contact">
-    <h2>Have cameras and a question?</h2>
-    <p>Send a short note about your setup and what you want to measure. A sample clip or photo helps. We will reply with an honest view on whether it is worth building.</p>
-    <p><a class="btn" href="mailto:hello@easiesttech.tech?subject=Project%20enquiry&body=What%20do%20you%20want%20to%20measure%3F%0A%0AHow%20many%20cameras%20and%20what%20kind%3F%0A%0AWhere%20should%20it%20run%20(cloud%2C%20a%20PC%2C%20a%20small%20device)%3F%0A%0AA%20sample%20clip%20or%20photo%20link%20if%20you%20have%20one%3A%0A">Email us</a></p>
-    <p class="mail"><a href="mailto:hello@easiesttech.tech" style="color:var(--bandink)">hello@easiesttech.tech</a></p>
-    <p class="small" style="color:#b9cad2">If the button does nothing, copy the address into your mail app.</p>
-  </div>
+<h2>Services</h2>
+<p class="sub">Small, focused jobs with a clear question and a measurable answer. You can start with just the first one.</p>
+<div class="grid"><div class="card"><h3><a href="/services/#feasibility">Feasibility check</a></h3><p>We test your sample footage and tell you honestly whether the idea is realistic, and what would help if it is not.</p><p class="small">Typical time: 2 to 5 working days after we receive the clips</p></div><div class="card"><h3><a href="/services/#proof-of-concept">Proof of concept</a></h3><p>A working prototype running on your footage, so you decide from something you can watch and not from a pitch.</p><p class="small">Typical time: 1 to 3 weeks, depending on how varied the footage is</p></div><div class="card"><h3><a href="/services/#video-analytics-build">Video analytics build</a></h3><p>Counting, zones, dwell time, direction and alerts from camera feeds, with the awkward cases planned for.</p><p class="small">Typical time: 3 to 8 weeks, mostly set by the number of cameras and how hard the scene is</p></div><div class="card"><h3><a href="/services/#custom-models">Custom detection models</a></h3><p>Train and tune a detector on your own images, with a report on where it works and where it fails.</p><p class="small">Typical time: 1 to 3 weeks if labelled data exists; longer if labelling is part of the job</p></div><div class="card"><h3><a href="/services/#edge-deployment">Edge deployment</a></h3><p>Make a model smaller and faster so it runs on a CPU-only box or a low-power device within your limits.</p><p class="small">Typical time: 1 to 3 weeks, depending on the device and how much accuracy you can trade</p></div><div class="card"><h3><a href="/services/#review">Review and second opinion</a></h3><p>A look at your metrics, data or plan before you spend more on them.</p><p class="small">Typical time: 2 to 5 working days</p></div></div>
+<p class="mt"><a href="/services/">What each service includes, what we need from you and what it does not do</a></p>
 </div></section>
+
+<section><div class="wrap">
+<div class="band">
+<h2>Try it before you write to us</h2>
+<p>The CV Test Bench is a free browser app for testing detection models on footage. Use a webcam or a video file, add your own ONNX model, and see detections, tracking, zones and alerts. It runs in the page and nothing is uploaded.</p>
+<div class="btns"><a class="btn" href="https://mhmasum.dev/cv-test-bench/">Open the CV Test Bench</a><a class="btn alt" href="/demos/">All demos</a></div>
+<p class="small" style="margin:14px 0 0;color:var(--bandmuted)">The demo footage is AI-generated and we have no customer case studies yet. <a href="/demos/">Details on the demos page</a>.</p>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<h2>How a project runs</h2>
+<p class="sub">Short steps. You can stop after any of them.</p>
+<ol class="steps">
+<li><h3>Talk</h3><p>You tell us what you want to measure and what cameras you have.</p></li>
+<li><h3>Check</h3><p>We try your sample footage and say whether it is worth building.</p></li>
+<li><h3>Prototype</h3><p>A first version on your footage that you can watch working.</p></li>
+<li><h3>Evaluate</h3><p>Measured accuracy, speed and failure cases, in plain language.</p></li>
+<li><h3>Deploy</h3><p>Packaged to run where you need it, with notes your team can follow.</p></li>
+</ol>
+<p class="mt"><a href="/process/">More detail on each step</a></p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Latest from the blog</h2>
+<p class="sub">Practical notes on detection models, datasets, evaluation and edge hardware, written by the person who does the work.</p>
+<ul class="posts"><li><a href="https://blog.mhmasum.dev/posts/onnx-vs-openvino/">ONNX vs OpenVINO: What Each One Is and Which to Use for Detection</a><time datetime="2026-12-03">3 Dec 2026</time></li><li><a href="https://blog.mhmasum.dev/posts/yolo-vs-rt-detr/">YOLO vs RT-DETR: How to Choose a Real-Time Object Detector</a><time datetime="2026-12-02">2 Dec 2026</time></li><li><a href="https://blog.mhmasum.dev/posts/opencv-vs-yolo/">OpenCV vs YOLO: What Each One Does and How They Work Together</a><time datetime="2026-12-02">2 Dec 2026</time></li><li><a href="https://blog.mhmasum.dev/posts/find-label-errors-with-model-disagreements/">Find Label Errors in a Detection Dataset by Using a Model&#x27;s Disagreements</a><time datetime="2026-12-02">2 Dec 2026</time></li></ul>
+<p class="mt"><a href="https://blog.mhmasum.dev/">All posts on Vision Field Notes</a></p>
+</div></section>
+
+<section><div class="wrap">
+<h2>Questions</h2>
+<details><summary>Do I need special cameras?</summary><p>Usually not. Most IP cameras, webcams and even recorded files work. What matters more is the angle, the lighting and how big people or objects appear in the frame. We check a sample of your footage before agreeing to anything.</p></details><details><summary>Does the video have to go to the cloud?</summary><p>No. Models can run on a normal PC, a CPU-only box or a small edge device next to the camera, so footage can stay on site. Whether that is fast enough depends on the model and the hardware, and we measure it.</p></details><details><summary>How accurate will it be?</summary><p>It depends on your scene. We will not quote a number before seeing your footage. In the evaluation step you get measured results on your own clips, including the cases where it fails.</p></details><details><summary>Is the demo footage real?</summary><p>No. The demo clips on the live demo and on YouTube are AI-generated, so nobody&#x27;s real cameras or customers are shown. They show how the software behaves, not results from a customer site.</p></details><details><summary>Can you tell me whether this is worth it before I spend money?</summary><p>Yes, that is what the feasibility check is for. If a camera is the wrong tool, or your footage is too poor, we will say so.</p></details><details><summary>Who will I be dealing with?</summary><p>Easiest Tech is a small studio run by Maidul Hasan Masum, an AI engineer. You deal with the person doing the work. Write to hello@easiesttech.tech.</p></details><details><summary>Do you publish prices?</summary><p>No. Cost depends on the scope, so there is no price list. After your first note we say what the first step involves and what it costs before you commit to it.</p></details>
+</div></section>
+
+<section><div class="wrap">
+<div class="band cta-band">
+<h2>Have cameras and a question?</h2>
+<p>Send a short note about your setup and what you want to measure. A sample clip or photo helps. We will reply with an honest view on whether it is worth building.</p>
+<div class="btns" style="justify-content:center"><a class="btn" href="mailto:hello@easiesttech.tech?subject=Enquiry%3A%20video%20analytics%20project&amp;body=Hi%2C%0A%0AI%27d%20like%20to%20ask%20about%20a%20project.%0A%0AName%20and%20company%3A%0A%0AWhat%20I%20want%20to%20measure%3A%0A%0AAbout%20the%20cameras%0A-%20How%20many%20cameras%2C%20and%20indoors%20or%20outdoors%0A-%20Roughly%20how%20high%20they%20are%20mounted%20and%20what%20they%20point%20at%0A-%20Live%20stream%20%28RTSP%20or%20similar%29%20or%20recorded%20files%0A%0AWhat%20you%20want%20measured%0A-%20The%20question%20in%20one%20sentence%20%28for%20example%3A%20how%20many%20people%20come%20in%20per%20hour%29%0A-%20What%20a%20useful%20answer%20looks%20like%2C%20and%20what%20it%20would%20change%20for%20you%0A%0ASample%20footage%0A-%20A%20few%20short%20clips%20from%20the%20real%20camera%2C%20in%20different%20lighting%20if%20possible%0A-%20Please%20blur%20or%20leave%20out%20anything%20you%20are%20not%20allowed%20to%20share%0A%0AWhere%20it%20has%20to%20run%0A-%20Existing%20PC%20or%20server%2C%20a%20small%20device%2C%20or%20open%0A-%20Whether%20video%20is%20allowed%20to%20leave%20the%20site%0A%0ATiming%0A-%20Any%20date%20you%20are%20working%20towards%0A%0AThanks%2C%0A">Email us</a><a class="btn alt" href="/contact/">What to include</a></div>
+</div>
+</div></section>
+
 </main>
-
-<footer><div class="wrap">
-  <span>&copy; <span id="y">2026</span> Easiest Tech</span>
-  <span><a href="https://mhmasum.dev/cv-test-bench/">CV Test Bench</a> &middot; <a href="https://blog.mhmasum.dev/">Blog</a> &middot; <a href="https://github.com/mh-masum6875">GitHub</a> &middot; <a href="https://www.youtube.com/@easiesttech6875">YouTube</a> &middot; <a href="https://www.facebook.com/easiesttech/">Facebook</a></span>
-</div></footer>
-
-<script>
-(function(){
-  var mq=window.matchMedia('(prefers-color-scheme: dark)');
-  function set(){document.getElementById('logo').src=mq.matches?'icon-dark.svg':'icon-light.svg'}
-  set(); if(mq.addEventListener) mq.addEventListener('change',set);
-  document.getElementById('y').textContent=new Date().getFullYear();
-})();
-</script>
+<footer>
+<div class="wrap">
+<div><h2>Easiest Tech</h2><p>A small computer vision and edge AI studio, run by Maidul Hasan Masum.</p><p><a class="mail" href="mailto:hello@easiesttech.tech">hello@easiesttech.tech</a></p></div>
+<div><h2>Pages</h2><ul><li><a href="/services/">Services</a></li><li><a href="/process/">How it works</a></li><li><a href="/demos/">Demos</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li><li><a href="/privacy/">Privacy</a></li></ul></div>
+<div><h2>Elsewhere</h2><ul><li><a href="https://mhmasum.dev/cv-test-bench/">CV Test Bench</a></li><li><a href="https://blog.mhmasum.dev/">Blog</a></li><li><a href="https://www.youtube.com/@easiesttech6875">YouTube</a></li><li><a href="https://github.com/mh-masum6875">GitHub</a></li><li><a href="https://www.facebook.com/easiesttech/">Facebook</a></li></ul></div>
+</div>
+<div class="wrap"><p class="small">&copy; 2026 Easiest Tech. Demo footage on this site is AI-generated.</p></div>
+</footer>
 </body>
 </html>
