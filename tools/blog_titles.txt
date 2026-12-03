@@ -1,0 +1,111 @@
+https://blog.mhmasum.dev/posts/onnx-vs-openvino/|ONNX vs OpenVINO: What Each One Is and Which to Use for Detection
+https://blog.mhmasum.dev/posts/yolo-vs-rt-detr/|YOLO vs RT-DETR: How to Choose a Real-Time Object Detector
+https://blog.mhmasum.dev/posts/opencv-vs-yolo/|OpenCV vs YOLO: What Each One Does and How They Work Together
+https://blog.mhmasum.dev/posts/find-label-errors-with-model-disagreements/|Find Label Errors in a Detection Dataset by Using a Model&#39;s Disagreements
+https://blog.mhmasum.dev/posts/size-a-power-supply-for-an-edge-ai-device/|Edge AI Device Power Supply: How to Size It So the Box Doesn&#39;t Reboot
+https://blog.mhmasum.dev/posts/dwell-time-in-video-analytics/|Dwell Time in Video Analytics: How to Measure It and Why Numbers Mislead
+https://blog.mhmasum.dev/posts/crop-to-roi-before-inference/|Cropping to a Region of Interest Before Inference: Gains and Pitfalls
+https://blog.mhmasum.dev/posts/tracker-id-switches-and-double-counting/|Tracker ID Switches and Double Counting: Diagnosing Count Errors
+https://blog.mhmasum.dev/posts/how-many-pixels-on-target-camera-distance-and-lens/|Pixels on Target: How Far Can a Camera Detect, and Which Lens Do You Need?
+https://blog.mhmasum.dev/posts/lightdecision-1-open-weight-decision-model/|LightDecision-1: An Open Model That Picks One Option From an Image in a Single Pass
+https://blog.mhmasum.dev/posts/exposure-shutter-speed-and-gain-for-detection/|Exposure, Shutter Speed and Gain: Camera Settings That Decide Detection Quality
+https://blog.mhmasum.dev/posts/debug-overlays-that-help/|Debug Overlays That Actually Help
+https://blog.mhmasum.dev/posts/computer-vision-for-software-engineers-what-carries-over/|Computer Vision for Software Engineers: What Carries Over and What Doesn&#39;t
+https://blog.mhmasum.dev/posts/first-week-of-a-computer-vision-freelance-project/|Computer Vision Tips for Freelancers: Your First Week on a New Project
+https://blog.mhmasum.dev/posts/night-and-bad-weather-test-set/|Building a Night and Bad-Weather Test Set
+https://blog.mhmasum.dev/posts/yolo-dataset-format-explained/|YOLO Dataset Format Explained: Labels, data.yaml and Common Mistakes
+https://blog.mhmasum.dev/posts/test-time-augmentation-for-detection/|Test-Time Augmentation for Detection: When It Is Worth the Cost
+https://blog.mhmasum.dev/posts/improve-computer-vision-skills/|How to Improve Computer Vision Skills: 7 Habits That Work After the Tutorials
+https://blog.mhmasum.dev/posts/botsort-vs-bytetrack/|BoT-SORT vs ByteTrack: Choosing a Tracker in Ultralytics
+https://blog.mhmasum.dev/posts/site-surveys-before-promising-results/|Site Surveys: What to Check Before Promising a Result
+https://blog.mhmasum.dev/posts/reading-yolo-training-curves/|Reading YOLO Training Curves: When to Stop and What to Change
+https://blog.mhmasum.dev/posts/cpu-only-inference-openvino-onnx-runtime/|ONNX Runtime vs OpenVINO on CPU: Which to Use and How to Tune It
+https://blog.mhmasum.dev/posts/per-camera-configuration-at-scale/|Managing Per-Camera Configuration at Scale
+https://blog.mhmasum.dev/posts/main-stream-or-substream-for-analytics/|Main Stream or Substream: Choosing Resolution and Bitrate for Analytics
+https://blog.mhmasum.dev/posts/turning-down-a-computer-vision-project/|Turning Down a Computer Vision Project (and Offering Something Better)
+https://blog.mhmasum.dev/posts/merge-or-split-detection-classes/|Single-Class or Multi-Class: When to Merge or Split Detection Classes
+https://blog.mhmasum.dev/posts/watchdogs-for-unattended-edge-boxes/|Watchdogs and Self-Recovery for Unattended Edge Boxes
+https://blog.mhmasum.dev/posts/deduplicating-video-frames-before-labelling/|Deduplicating Video Frames Before Labelling
+https://blog.mhmasum.dev/posts/profiling-a-python-vision-pipeline/|Profiling a Python Vision Pipeline: Finding the Real Bottleneck
+https://blog.mhmasum.dev/posts/how-many-fps-does-analytics-need/|How Many Frames per Second Does Your Analytics Need?
+https://blog.mhmasum.dev/posts/detector-confidence-is-not-a-probability/|Why a Detector&#39;s Confidence Is Not a Probability
+https://blog.mhmasum.dev/posts/estimating-a-computer-vision-project/|Estimating a Computer Vision Project: Where the Time Really Goes
+https://blog.mhmasum.dev/posts/updating-models-on-edge-devices/|Updating Models on Edge Devices Without Bricking Them
+https://blog.mhmasum.dev/posts/pseudo-labelling-with-a-larger-model/|Pseudo-Labelling with a Larger Model: Time Saver or Data Poison?
+https://blog.mhmasum.dev/posts/building-a-replay-set/|Building a Replay Set of Recorded Footage
+https://blog.mhmasum.dev/posts/alerts-at-the-wrong-time-of-day/|Alerts at the Wrong Time of Day: Time Zones, DST and Camera Clocks
+https://blog.mhmasum.dev/posts/writing-results-reports-for-clients/|Writing a Results Report a Non-Technical Client Will Read
+https://blog.mhmasum.dev/posts/preprocessing-mismatches-that-cost-accuracy/|Preprocessing Mismatches That Silently Cost Accuracy
+https://blog.mhmasum.dev/posts/measuring-label-quality-annotator-agreement/|Measuring Label Quality with Annotator Agreement
+https://blog.mhmasum.dev/posts/hardware-video-decoding-on-edge/|Hardware Video Decoding: Why Decode Is Often the Real Bottleneck
+https://blog.mhmasum.dev/posts/eu-ai-act-delay-camera-analytics/|The EU AI Act Delay: What Camera Analytics Teams Should Know
+https://blog.mhmasum.dev/posts/metrics-and-logging-for-vision-services/|Metrics and Logging for a Vision Service
+https://blog.mhmasum.dev/posts/day-night-switching-ir-cut-filter/|Day/Night Switching: Why Detections Change When the IR Filter Flips
+https://blog.mhmasum.dev/posts/annotation-guide-labellers-can-follow/|Writing an Annotation Guide Labellers Can Follow
+https://blog.mhmasum.dev/posts/microchip-completes-hailo-acquisition/|Microchip Completes Its Hailo Acquisition: What It Means for Edge Vision Projects
+https://blog.mhmasum.dev/posts/handover-documentation-for-cv-systems/|Handover Documentation for a Computer Vision System
+https://blog.mhmasum.dev/posts/yolo27-announced-what-to-do-before-it-ships/|YOLO27 Release Date: What We Know and What to Check Before You Switch
+https://blog.mhmasum.dev/posts/versioning-datasets-and-models/|Versioning Datasets and Models Together
+https://blog.mhmasum.dev/posts/input-resolution-or-model-size/|Input Resolution or Model Size: Which to Increase for Small Objects
+https://blog.mhmasum.dev/posts/variable-frame-rate-at-night/|When the Camera Changes Its Frame Rate at Night
+https://blog.mhmasum.dev/posts/memory-budgets-on-small-boards/|Memory Budgets on Small Boards: What Actually Fits
+https://blog.mhmasum.dev/posts/customer-footage-does-not-match-the-demo/|When the Customer&#39;s Footage Doesn&#39;t Match the Demo
+https://blog.mhmasum.dev/posts/hard-negative-mining-from-production/|Hard Negative Mining from Production Footage
+https://blog.mhmasum.dev/posts/evaluate-video-analytics-by-events/|Measuring Video Analytics by Events, Not Frames
+https://blog.mhmasum.dev/posts/comparing-two-detectors-fairly/|Comparing Two Detectors Fairly
+https://blog.mhmasum.dev/posts/regression-tests-for-vision-pipelines/|Regression Tests for a Vision Pipeline
+https://blog.mhmasum.dev/posts/agree-a-measurable-target-with-a-client/|Agreeing a Measurable Target with a Client Before You Start
+https://blog.mhmasum.dev/posts/why-your-test-set-flatters-you/|Why Your Test Set Flatters You
+https://blog.mhmasum.dev/posts/thermal-throttling-on-edge-devices/|Thermal Throttling on Edge Devices: Detecting It and Planning for It
+https://blog.mhmasum.dev/posts/what-map-hides/|What mAP Hides: Seven Things a Single Score Won&#39;t Tell You
+https://blog.mhmasum.dev/posts/detect-dirty-blocked-moved-camera/|Detecting a Dirty, Blocked or Moved Camera Automatically
+https://blog.mhmasum.dev/posts/map-precision-recall-explained/|mAP, Precision and Recall: How to Read Detection Results
+https://blog.mhmasum.dev/posts/zone-intrusion-and-dwell-time/|Zone Intrusion and Dwell Time Alerts in Video Analytics
+https://blog.mhmasum.dev/posts/yolov5-vs-yolov8-vs-yolo11/|YOLOv5 vs YOLOv8 vs YOLO11: Which Should You Use?
+https://blog.mhmasum.dev/posts/yolo-licenses-explained/|YOLO Licenses Explained: AGPL, GPL and Commercial Use
+https://blog.mhmasum.dev/posts/what-is-yolo/|What Is YOLO? Object Detection Explained Without the Math
+https://blog.mhmasum.dev/posts/train-on-google-colab/|Training on Google Colab: Limits and Workarounds
+https://blog.mhmasum.dev/posts/train-val-test-split-video-frames/|Train/Validation Split for Video Frames: Stop Data Leakage
+https://blog.mhmasum.dev/posts/train-yolo-on-a-custom-dataset/|Train YOLO on a Custom Dataset: A Step-by-Step Guide
+https://blog.mhmasum.dev/posts/tensorrt-speedup-guide/|TensorRT for YOLO: When and How to Use It
+https://blog.mhmasum.dev/posts/python-environment-for-computer-vision/|Setting Up a Clean Python Environment for Computer Vision
+https://blog.mhmasum.dev/posts/scaling-to-hundreds-of-camera-streams/|Scaling Video Analytics to Hundreds of Camera Streams
+https://blog.mhmasum.dev/posts/yolo-on-raspberry-pi-5/|Running YOLO on a Raspberry Pi 5: What to Expect
+https://blog.mhmasum.dev/posts/onnx-runtime-web-in-the-browser/|Running Object Detection in the Browser with ONNX Runtime Web
+https://blog.mhmasum.dev/posts/reduce-false-alarms-in-production/|Reducing False Alarms in Production Video Analytics
+https://blog.mhmasum.dev/posts/read-rtsp-streams-with-opencv/|Reading RTSP Streams with OpenCV and FFmpeg
+https://blog.mhmasum.dev/posts/raspberry-pi-vs-jetson-orin-nano/|Raspberry Pi vs Jetson Orin Nano for Object Detection
+https://blog.mhmasum.dev/posts/raspberry-pi-ai-kit-hailo/|Raspberry Pi AI Kit and Hailo Accelerators: Is It Worth It?
+https://blog.mhmasum.dev/posts/privacy-and-ethics-camera-analytics/|Privacy and Ethics in Camera Analytics
+https://blog.mhmasum.dev/posts/power-cooling-storage-edge-ai-box/|Power, Cooling and Storage for a Reliable Edge AI Box
+https://blog.mhmasum.dev/posts/people-counting-line-crossing/|People Counting with Line Crossing: A Practical Tutorial
+https://blog.mhmasum.dev/posts/opencv-essentials-for-cv-engineers/|OpenCV Essentials Every Computer Vision Engineer Needs
+https://blog.mhmasum.dev/posts/object-tracking-bytetrack-explained/|Object Tracking Explained: SORT, ByteTrack and Friends
+https://blog.mhmasum.dev/posts/choosing-yolo-model-size/|Nano, Small, Medium: How to Choose a YOLO Model Size
+https://blog.mhmasum.dev/posts/measuring-fps-and-latency-correctly/|Measuring FPS and Latency Correctly
+https://blog.mhmasum.dev/posts/iou-and-nms-explained/|IoU and Non-Maximum Suppression, Explained with Examples
+https://blog.mhmasum.dev/posts/int8-quantization-explained/|INT8 Quantization for Detectors: Benefits and Risks
+https://blog.mhmasum.dev/posts/spotting-overfitting-in-detection/|How to Spot Overfitting in Object Detection
+https://blog.mhmasum.dev/posts/yolov7-reparameterization/|How YOLOv7 Gets Real-Time Speed with Re-parameterization
+https://blog.mhmasum.dev/posts/how-many-images-do-you-need/|How Many Images Do You Need to Train an Object Detector?
+https://blog.mhmasum.dev/posts/host-cv-demos-free-on-github-pages/|Host Computer Vision Demos for Free on GitHub Pages
+https://blog.mhmasum.dev/posts/handling-rtsp-dropouts-and-reconnects/|Handling RTSP Dropouts: Reconnects and Health Checks
+https://blog.mhmasum.dev/posts/freelancing-in-computer-vision/|Freelancing in Computer Vision: Tips for Winning Your First Jobs
+https://blog.mhmasum.dev/posts/fine-tuning-yolo-transfer-learning/|Fine-Tuning YOLO: Transfer Learning Explained
+https://blog.mhmasum.dev/posts/export-yolo-to-onnx/|Export YOLO to ONNX and Run It with ONNX Runtime
+https://blog.mhmasum.dev/posts/experiment-tracking-tensorboard-wandb-mlflow/|Experiment Tracking: TensorBoard, Weights &amp; Biases and MLflow
+https://blog.mhmasum.dev/posts/dockerize-a-computer-vision-app/|Dockerize a Computer Vision App for Edge and Cloud
+https://blog.mhmasum.dev/posts/designing-alert-rules/|Designing Alert Rules: Schedules, Cooldowns and Escalation
+https://blog.mhmasum.dev/posts/data-augmentation-for-detection/|Data Augmentation for Object Detection: What Helps and What Hurts
+https://blog.mhmasum.dev/posts/confidence-threshold-tuning/|Confidence Thresholds: Tuning a Detector to Cut False Alarms
+https://blog.mhmasum.dev/posts/computer-vision-engineer-roadmap/|Computer Vision Roadmap: What to Learn First, Stage by Stage
+https://blog.mhmasum.dev/posts/cloud-gpus-for-training-compared/|Cloud GPUs for Model Training: How to Choose
+https://blog.mhmasum.dev/posts/classification-vs-detection-vs-segmentation/|Classification vs Detection vs Segmentation: Pick the Right Task
+https://blog.mhmasum.dev/posts/class-imbalance-and-small-objects/|Class Imbalance and Small Objects: Practical Fixes
+https://blog.mhmasum.dev/posts/best-cameras-for-computer-vision/|Choosing a Camera for Computer Vision Projects
+https://blog.mhmasum.dev/posts/cvat-vs-label-studio-vs-roboflow/|CVAT vs Roboflow vs Label Studio: Which Annotation Tool to Choose
+https://blog.mhmasum.dev/posts/computer-vision-portfolio-that-gets-clients/|Build a Computer Vision Portfolio That Gets Clients
+https://blog.mhmasum.dev/posts/books-and-courses-for-computer-vision/|Best Books and Courses for Learning Computer Vision
+https://blog.mhmasum.dev/posts/annotation-mistakes-that-hurt-models/|Annotation Mistakes That Quietly Ruin Your Model
+https://blog.mhmasum.dev/posts/anchor-free-vs-anchor-based-detectors/|Anchor-Free vs Anchor-Based Object Detectors
+https://blog.mhmasum.dev/posts/pre-deployment-testing-checklist/|A Pre-Deployment Testing Checklist for Vision Models

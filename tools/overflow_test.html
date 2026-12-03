@@ -1,0 +1,12 @@
+<!doctype html><meta charset="utf-8"><title>overflow test</title>
+<body><pre id="out">running</pre><div id="f"></div>
+<script>
+// Serve the repo root with python -m http.server, open /tools/overflow_test.html?w=375
+const W=+new URLSearchParams(location.search).get('w')||375;
+const pages=["/","/solutions/","/solutions/people-counting/","/solutions/dwell-time-and-zone-alerts/","/solutions/edge-ai-deployment/","/industries/","/services/","/how-we-work/","/technology/","/resources/","/demos/","/about/","/collaborate/","/contact/","/privacy/","/terms/","/ai-generated-footage/","/404.html"];
+const res=[];let n=0;
+for(const p of pages){const i=document.createElement('iframe');i.style.cssText='width:'+W+'px;height:600px;border:0;position:absolute;left:0;top:0;visibility:hidden';i.src=p;
+i.onload=()=>{const d=i.contentDocument.documentElement;res.push(p+' scrollW='+d.scrollWidth+' clientW='+d.clientWidth+(d.scrollWidth>d.clientWidth?' OVERFLOW':''));
+ if(++n==pages.length){document.getElementById('out').textContent=res.sort().join('\n')+'\nDONE';}};
+document.getElementById('f').appendChild(i);}
+</script>
