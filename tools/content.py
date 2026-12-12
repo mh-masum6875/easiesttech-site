@@ -60,11 +60,11 @@ SAMEAS = [YT, GH, FB, BLOG + "/", PERSONAL + "/"]
 ORG = {"@type": "Organization", "@id": ORG_ID, "name": "Easiest Tech", "url": SITE + "/",
        "logo": {"@type": "ImageObject", "url": SITE + "/logo-512.png", "width": 512, "height": 512},
        "email": EMAIL, "description": "A small computer vision and edge AI studio: people counting, dwell time, zone alerts and on-device deployment.",
-       "founder": {"@id": FOUNDER_ID}, "address": {"@type": "PostalAddress", "addressLocality": "Kuala Lumpur", "addressCountry": "MY"},
+       "founder": {"@id": FOUNDER_ID}, "address": {"@type": "PostalAddress", "addressLocality":"Singapore","addressCountry":"SG"},
        "sameAs": SAMEAS, "contactPoint": {"@type": "ContactPoint", "contactType": "sales", "email": EMAIL, "availableLanguage": "English"}}
 PERSON = {"@type": "Person", "@id": FOUNDER_ID, "name": "Maidul Hasan Masum", "jobTitle": "AI engineer, founder of Easiest Tech",
           "url": SITE + "/about/", "worksFor": {"@id": ORG_ID},
-          "address": {"@type": "PostalAddress", "addressLocality": "Kuala Lumpur", "addressCountry": "MY"},
+          "address": {"@type": "PostalAddress", "addressLocality":"Singapore","addressCountry":"SG"},
           "knowsAbout": ["Computer vision", "Object detection", "Edge AI", "Video analytics"],
           "sameAs": [PERSONAL + "/", GH, "https://www.linkedin.com/in/mhmasum6875", "https://scholar.google.com/citations?user=vjshqTUAAAAJ"]}
 def ctx(*objs): return {"@context": "https://schema.org", "@graph": list(objs)}

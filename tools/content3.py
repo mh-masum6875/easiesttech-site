@@ -37,7 +37,7 @@ def pages_b():
         sec(row("Mission", "<p>Help small teams find out whether a camera can answer their question, and build the small useful version if it can. This is the kind of work small teams are often priced out of.</p>") +
             row("How we approach it", ul(["<strong>Test first.</strong> Every job starts with your footage, not a sales pitch.", "<strong>Measure honestly.</strong> Speed and accuracy come from runs you can repeat, with failures reported next to successes.", "<strong>Say no when it is right.</strong> If a camera is the wrong tool, we tell you.", "<strong>You own the result.</strong> Code, model files and report are yours."])) +
             row("Company status", '<p>Easiest Tech is currently a sole-founder studio and is not yet a registered company. We are preparing to register as a company, and we will update this site and our <a href="/terms/">terms</a> when that is done.</p><p>We have no customer case studies yet, and we show no logos or testimonials because there are none. Demo footage is AI-generated.</p>', "status") +
-            row("Founder", '<h3 id="maidul">Maidul Hasan Masum</h3><p>AI engineer based in Kuala Lumpur, Malaysia. He works in English and keeps UTC+8 hours, with a few hours of overlap with Europe and Australia each day.</p>' + ul([
+            row("Founder", '<h3 id="maidul">Maidul Hasan Masum</h3><p>AI engineer based in Singapore. He works in English and keeps UTC+8 hours, with a few hours of overlap with Europe and Australia each day.</p>' + ul([
                 "AI Algorithm Engineer at Graymatics in Singapore since September 2023. He designs, trains and deploys the models behind video analytics products for waste, traffic, retail, safety and security.",
                 "MSc by research at Universiti Malaya, on object detection for tiny wireless sensor devices. The thesis has been submitted and is awaiting examination.",
                 "First author of a review paper published in IEEE Sensors Journal in 2025.",
@@ -46,7 +46,7 @@ def pages_b():
             row("Public work", ul(['<a href="%s">CV Test Bench</a>, a free browser app for testing vision models' % BENCH, '<a href="%s/">Vision Field Notes</a>, our blog' % BLOG, '<a href="%s">GitHub</a>, including open research code' % GH, '<a href="%s">YouTube</a>, demo scenarios (AI-generated footage)' % YT]))) + \
         cta("Want to work with us?", "Send a short note about your cameras and what you want to measure.")
     P.append(dict(path="/about/", title="About Easiest Tech | Computer Vision and Edge AI Studio",
-                  desc="Easiest Tech is a small computer vision and edge AI studio in Kuala Lumpur, run by AI engineer Maidul Hasan Masum. Our mission, approach and company status, stated plainly.",
+                  desc="Easiest Tech is a small computer vision and edge AI studio in Singapore, run by AI engineer Maidul Hasan Masum. Our mission, approach and company status, stated plainly.",
                   body=body, crumbs=[("About", "/about/")], ld=[ctx({"@type": "AboutPage", "@id": SITE + "/about/#page", "url": SITE + "/about/", "name": "About Easiest Tech", "about": {"@id": ORG_ID}}, PERSON)]))
 
     cmail = mailto("Collaboration: ", "Hi,\n\nI'd like to talk about working together.\n\nWho I am (role, background, links):\n\nHow I'd like to collaborate (freelance help, research, something else):\n\nWhat I can do, in a few lines:\n\nHours and time zone I work in:\n\nThanks,\n")
@@ -70,7 +70,7 @@ def pages_b():
             row("What to send", "<p>None of this is required. A rough description is enough to start, and we ask for the rest if we need it.</p>" + cols) +
             row("What happens next", "<p>We reply by email, usually with a few questions or a view on the best first step. Before any work starts we send a written scope with the timeline and cost. Nothing is charged before you agree to it.</p>") +
             row("Please do not send", '<p>Passwords, camera login details or footage you are not permitted to share. We can work with a few blurred or sample clips. If you need an NDA first, say so in your first message. See <a href="/how-we-work/#data-handling-and-security">how we handle data</a>.</p>') +
-            row("Where we are", "<p>Easiest Tech works remotely from Kuala Lumpur, Malaysia (UTC+8). We do not publish a street address or phone number. Email is the way to reach us.</p>") +
+            row("Where we are", "<p>Easiest Tech works remotely from Singapore (UTC+8). We do not publish a street address or phone number. Email is the way to reach us.</p>") +
             row("Other enquiries", '<p>For collaboration or freelance work, see <a href="/collaborate/">Collaborate</a>.</p>'))
     P.append(dict(path="/contact/", title="Contact Easiest Tech | Email Us About Your Cameras",
                   desc="Email hello@easiesttech.tech with a short description of your cameras and what you want to measure. A prefilled checklist and what to expect next.",
@@ -85,7 +85,7 @@ def pages_b():
     P.append(dict(path="/privacy/", title="Privacy | Easiest Tech", desc="This website uses no analytics, cookies or third-party scripts. What we do with emails and sample footage you send us.", body=body, crumbs=[("Privacy", "/privacy/")], ld=[]))
 
     body = phero("Legal", "Terms of use and website disclaimer", "Plain terms for using this website. Project work is covered by a separate written scope.") + \
-        sec('<div class="prose"><h2>About this site</h2><p>This website is operated by Easiest Tech, currently a sole-founder studio run by Maidul Hasan Masum in Kuala Lumpur, Malaysia. It is not yet a registered company. We are preparing to register as a company, and we will update these terms and the rest of the site when that happens.</p>' +
+        sec('<div class="prose"><h2>About this site</h2><p>This website is operated by Easiest Tech, currently a sole-founder studio run by Maidul Hasan Masum in Singapore. It is not yet a registered company. We are preparing to register as a company, and we will update these terms and the rest of the site when that happens.</p>' +
             '<h2>Information, not advice</h2><p>The pages describe what we do and how we think about it. They are general information, not professional, legal or safety advice, and not an offer. We try to keep them accurate, but we give no warranty that they are complete or current.</p>' +
             '<h2>Results depend on your scene</h2><p>What a camera system can measure depends on the camera angle, lighting, resolution and what is in the scene. Nothing on this site promises a particular accuracy. Computer vision output should not be the only safeguard where a missed event could hurt someone.</p>' +
             '<h2>Demos and AI-generated footage</h2><p>Demo footage on this site, on YouTube and in the CV Test Bench demos is AI-generated and does not show real people or customer sites. See <a href="/ai-generated-footage/">AI-generated footage</a>.</p>' +

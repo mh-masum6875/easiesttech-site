@@ -47,13 +47,13 @@ def pages_a():
     P = []
     sol_cards = "".join(card("Solution", v["name"], v["short"], "/solutions/%s/" % k) for k, v in SOL.items())
     ind = [("Retail", "/industries/#retail"), ("Workplace safety", "/industries/#workplace-safety"), ("Facilities", "/industries/#facilities"), ("Small manufacturing", "/industries/#small-manufacturing")]
-    status = '<div class="notice" style="margin:0;max-width:none"><h3>Where we are today</h3><p>Easiest Tech is a sole-founder studio run by Maidul Hasan Masum, an AI engineer in Kuala Lumpur. We are preparing to register as a company. We have no customer case studies to show yet, and the demo footage on this site is AI-generated.</p><p><a href="/about/">About us</a> &middot; <a href="/ai-generated-footage/">About the AI-generated footage</a></p></div>'
+    status = '<div class="notice" style="margin:0;max-width:none"><h3>Where we are today</h3><p>Easiest Tech is a sole-founder studio run by Maidul Hasan Masum, an AI engineer in Singapore. We are preparing to register as a company. We have no customer case studies to show yet, and the demo footage on this site is AI-generated.</p><p><a href="/about/">About us</a> &middot; <a href="/ai-generated-footage/">About the AI-generated footage</a></p></div>'
     body = f"""<div class="hero"><div class="wrap hgrid"><div>
 <span class="eyebrow">Computer vision and edge AI</span>
 <h1>Video analytics that runs on your own hardware.</h1>
 <p class="lead">Easiest Tech turns camera footage into counts, dwell times and alerts for small teams, and puts the result on a PC or small device you control. Fixed scope first. Results measured on your own footage.</p>
 <div class="btns"><a class="btn" href="/contact/">Talk to us</a><a class="btn alt" href="{BENCH}">Try the free CV Test Bench</a></div>
-<ul class="facts"><li>Runs on site, including CPU-only boxes</li><li>Written scope before any work starts</li><li>You own the code, models and report</li><li>Based in Kuala Lumpur, UTC+8</li></ul>
+<ul class="facts"><li>Runs on site, including CPU-only boxes</li><li>Written scope before any work starts</li><li>You own the code, models and report</li><li>Based in Singapore, UTC+8</li></ul>
 </div>{ILLUS}</div></div>
 {sec(shead("What we build", "Three kinds of problem, each with a measurable answer. Most start with a feasibility check on a few clips.") + '<div class="grid c3">' + sol_cards + '</div>')}
 {sec(shead("How a project runs", "Five short steps. Each ends with something you can look at, and you can stop after any of them.") + steps_html() + '<p style="margin-top:28px"><a href="/how-we-work/">How we work, deliverables and data handling</a></p>', alt=True)}
@@ -65,12 +65,12 @@ def pages_a():
     pro = {"@type": "ProfessionalService", "@id": SITE + "/#pro", "name": "Easiest Tech", "url": SITE + "/",
            "description": "Computer vision and edge AI projects for small teams: feasibility checks, proofs of concept, video analytics builds, custom detection models and edge deployment.",
            "email": EMAIL, "image": SITE + "/social-card.png", "parentOrganization": {"@id": ORG_ID}, "founder": {"@id": FOUNDER_ID},
-           "address": {"@type": "PostalAddress", "addressLocality": "Kuala Lumpur", "addressCountry": "MY"},
+           "address": {"@type": "PostalAddress", "addressLocality":"Singapore","addressCountry":"SG"},
            "knowsAbout": ["People counting", "Dwell time", "Zone alerts", "Edge AI", "Object detection"],
            "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s[1], "url": SITE + "/services/#" + s[0]}} for s in SERV]}}
     site = {"@type": "WebSite", "@id": SITE + "/#site", "url": SITE + "/", "name": "Easiest Tech", "publisher": {"@id": ORG_ID}}
     P.append(dict(path="/", title="Easiest Tech | Computer Vision and Edge AI for Small Teams",
-                  desc="Computer vision and edge AI studio in Kuala Lumpur. People counting, dwell time, zone alerts and models that run on your own hardware. Fixed scope, measured on your footage.",
+                  desc="Computer vision and edge AI studio in Singapore. People counting, dwell time, zone alerts and models that run on your own hardware. Fixed scope, measured on your footage.",
                   body=body, ld=[ctx(ORG, pro, site, PERSON), faq_ld(HOME_FAQ)]))
 
     body = phero("Solutions", "Solutions by use case", "Three problems we are set up to solve with a camera, a model and a clear way of checking the result.") + \

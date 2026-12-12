@@ -116,7 +116,7 @@ def render(pg):
 <footer class="site">
 <div class="wrap fgrid">
 <div class="fabout"><a class="brand" href="/" aria-label="Easiest Tech, home">{MARK}<span class="wm">Easiest <b>Tech</b></span></a>
-<p>Computer vision and edge AI for small teams. Run by Maidul Hasan Masum, an AI engineer in Kuala Lumpur, Malaysia (UTC+8).</p>
+<p>Computer vision and edge AI for small teams. Run by Maidul Hasan Masum, an AI engineer in Singapore (UTC+8).</p>
 <p><a class="mail" href="mailto:{EMAIL}">{EMAIL}</a></p></div>
 {cols}
 </div>
