@@ -122,7 +122,7 @@ def pages_a():
         cta("Not sure which one you need?", "Describe your cameras and your question. We will tell you which step makes sense first, or that none does.")
     svcs = [{"@type": "Service", "@id": SITE + "/services/#" + s[0], "name": s[1], "serviceType": "Computer vision and edge AI", "description": s[2], "url": SITE + "/services/#" + s[0], "provider": {"@id": ORG_ID}} for s in SERV]
     P.append(dict(path="/services/", title="Services: Feasibility to Deployment | Easiest Tech",
-                  desc="Feasibility checks, proofs of concept, video analytics builds, custom detection models, edge deployment and reviews. What you get, what we need, and what each does not cover.",
+                  desc="Feasibility checks, proofs of concept, video analytics builds, custom models, edge deployment and reviews. What you get, what we need and what each does not cover.",
                   body=body, crumbs=[("Services", "/services/")], ld=[ctx(*svcs)]))
 
     body = phero("How we work", "Small steps, written scope, results you can repeat", "Each step ends with something you can look at and decide on. You can stop after any of them.") + \
@@ -140,7 +140,7 @@ def pages_a():
             card("On site", "Footage can stay on your side", "Where footage may not leave your site, we can plan the work around that and test on a small blurred sample.") + '</div>' +
             '<p class="small" style="margin-top:22px">We hold no security certification. See also the <a href="/privacy/">privacy page</a>.</p></div>') + cta()
     P.append(dict(path="/how-we-work/", title="How We Work: Process, Handover and Data Handling | Easiest Tech",
-                  desc="Five steps from first note to deployment, what you receive at handover, and how we handle footage: on request, used for your project only, deleted at project end, NDA on request.",
+                  desc="Five steps from first note to deployment, what you get at handover, and how footage is handled: used only for your project, deleted at the end, NDA on request.",
                   body=body, crumbs=[("How we work", "/how-we-work/")], ld=[]))
     P.append(dict(path="/process/", title="How we work | Easiest Tech", desc="This page moved to /how-we-work/.", noindex=True, skip_sitemap=True,
                   head='<meta http-equiv="refresh" content="0; url=/how-we-work/">',
