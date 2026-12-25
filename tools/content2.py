@@ -64,7 +64,7 @@ def pages_a():
 {cta()}"""
     pro = {"@type": "ProfessionalService", "@id": SITE + "/#pro", "name": "Easiest Tech", "url": SITE + "/",
            "description": "Computer vision and edge AI projects for small teams: feasibility checks, proofs of concept, video analytics builds, custom detection models and edge deployment.",
-           "email": EMAIL, "image": SITE + "/social-card.png", "parentOrganization": {"@id": ORG_ID}, "founder": {"@id": FOUNDER_ID},
+           "email": EMAIL, "image": SITE + "/social-card.png", "logo": SITE + "/logo-512.png", "sameAs": ORG["sameAs"], "parentOrganization": {"@id": ORG_ID}, "founder": {"@id": FOUNDER_ID},
            "address": {"@type": "PostalAddress", "addressLocality":"Singapore","addressCountry":"SG"},
            "knowsAbout": ["People counting", "Dwell time", "Zone alerts", "Edge AI", "Object detection"],
            "hasOfferCatalog": {"@type": "OfferCatalog", "name": "Services", "itemListElement": [{"@type": "Offer", "itemOffered": {"@type": "Service", "name": s[1], "url": SITE + "/services/#" + s[0]}} for s in SERV]}}
