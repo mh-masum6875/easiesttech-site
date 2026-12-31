@@ -29,7 +29,7 @@ HOME_FAQ = [
  ("Does the video have to go to the cloud?", "No. Models can run on a normal PC, a CPU-only box or a small edge device next to the camera, so footage can stay on site. Whether that is fast enough depends on the model and the hardware, and we measure it."),
  ("How accurate will it be?", "It depends on your scene. We will not quote a number before seeing your footage. In the evaluation step you get measured results on your own clips, including the cases where it fails."),
  ("Is the demo footage real?", "No. The demo clips on the live demo and on YouTube are AI-generated, so nobody's real cameras or customers are shown. They show how the software behaves, not results from a customer site."),
- ("Is Easiest Tech a registered company?", "Not yet. It is currently a sole-founder studio run by Maidul Hasan Masum, and we are preparing to register as a company. We will update this site when that is done."),
+
  ("Can you tell me whether this is worth it before I spend money?", "Yes, that is what the feasibility check is for. If a camera is the wrong tool, or your footage is too poor, we will say so."),
  ("Do you publish prices?", "No. Cost depends on the scope, so there is no price list. After your first note we say what the first step involves and what it costs before you commit to it."),
 ]
@@ -58,7 +58,6 @@ def pages_a():
 {sec(shead("What we build", "Three kinds of problem, each with a measurable answer. Most start with a feasibility check on a few clips.") + '<div class="grid c3">' + sol_cards + '</div>')}
 {sec(shead("How a project runs", "Five short steps. Each ends with something you can look at, and you can stop after any of them.") + steps_html() + '<p style="margin-top:28px"><a href="/how-we-work/">How we work, deliverables and data handling</a></p>', alt=True)}
 {sec(shead("Where the technology applies", "These are areas where the same building blocks fit. They are not a list of clients, and we do not claim any.") + '<ul class="chips">' + "".join('<li><a href="%s">%s</a></li>' % (h, n) for n, h in ind) + '</ul>')}
-{sec(shead("Tools we use", "Open, widely used building blocks, each with a plain-English guide on our blog.") + '<ul class="chips">' + "".join('<li><a href="/technology/#%s">%s</a></li>' % (slug_of(n), n) for n, _, _ in TECH) + '</ul><p style="margin-top:22px"><a href="/technology/">See the technology page</a></p>', alt=True)}
 {sec('<div class="grid c3">' + status + card("Try it", "CV Test Bench", "A free browser app for trying a detection model on a webcam or video file, with tracking, zones and alerts. It runs in the page and nothing is uploaded.", BENCH, "Open the CV Test Bench") + card("Read", "Vision Field Notes", "Our blog: practical guides on dwell time, evaluation, datasets and powering edge devices. The best place to judge how we think about problems.", "/resources/", "Browse guides by topic") + '</div>')}
 {sec(shead("Questions we get first") + faq_html(HOME_FAQ), alt=True, wrap=" prose")}
 {cta()}"""
